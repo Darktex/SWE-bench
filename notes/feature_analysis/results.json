@@ -1,0 +1,2547 @@
+{
+  "total_features": 160,
+  "pattern_counts": {
+    "P4_NEW_METHOD": 70,
+    "P7_LINE_EDIT_ONLY": 80,
+    "P1_NEW_KWARG": 28,
+    "P5_NEW_TOPLEVEL_FN": 27,
+    "P6_NEW_TOPLEVEL_CLASS": 20,
+    "P3_ENV_VAR": 2,
+    "P2_REGISTRY_KEY": 1
+  },
+  "pattern_sets": {
+    "P4_NEW_METHOD": 26,
+    "P7_LINE_EDIT_ONLY": 73,
+    "P1_NEW_KWARG + P7_LINE_EDIT_ONLY": 4,
+    "P1_NEW_KWARG + P4_NEW_METHOD + P5_NEW_TOPLEVEL_FN": 3,
+    "P1_NEW_KWARG + P4_NEW_METHOD": 15,
+    "P1_NEW_KWARG + P4_NEW_METHOD + P6_NEW_TOPLEVEL_CLASS": 5,
+    "P5_NEW_TOPLEVEL_FN": 10,
+    "P3_ENV_VAR + P7_LINE_EDIT_ONLY": 2,
+    "P4_NEW_METHOD + P5_NEW_TOPLEVEL_FN": 6,
+    "P4_NEW_METHOD + P6_NEW_TOPLEVEL_CLASS": 7,
+    "P4_NEW_METHOD + P5_NEW_TOPLEVEL_FN + P6_NEW_TOPLEVEL_CLASS": 7,
+    "P1_NEW_KWARG + P4_NEW_METHOD + P5_NEW_TOPLEVEL_FN + P6_NEW_TOPLEVEL_CLASS": 1,
+    "P2_REGISTRY_KEY + P7_LINE_EDIT_ONLY": 1
+  },
+  "by_repo": {
+    "astropy/astropy": 4,
+    "django/django": 53,
+    "matplotlib/matplotlib": 31,
+    "pallets/flask": 1,
+    "pydata/xarray": 10,
+    "pylint-dev/pylint": 6,
+    "pytest-dev/pytest": 7,
+    "scikit-learn/scikit-learn": 11,
+    "sphinx-doc/sphinx": 30,
+    "sympy/sympy": 7
+  },
+  "leakage_suspect_count": 11,
+  "rows": [
+    {
+      "instance_id": "astropy__astropy-13734",
+      "repo": "astropy/astropy",
+      "title": "Add option to input/output column units for fixed width tables",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 33
+    },
+    {
+      "instance_id": "astropy__astropy-14379",
+      "repo": "astropy/astropy",
+      "title": "Space between value and unit",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 7,
+      "n_p2p": 75
+    },
+    {
+      "instance_id": "astropy__astropy-8715",
+      "repo": "astropy/astropy",
+      "title": "Silence warnings by default when reading in VO Tables",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 8,
+      "n_p2p": 22
+    },
+    {
+      "instance_id": "astropy__astropy-8747",
+      "repo": "astropy/astropy",
+      "title": "Support new clip ufunc",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "helper_clip"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 261
+    },
+    {
+      "instance_id": "django__django-10213",
+      "repo": "django/django",
+      "title": "Add an option to django-admin to always colorize output",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 16,
+      "n_p2p": 186
+    },
+    {
+      "instance_id": "django__django-10680",
+      "repo": "django/django",
+      "title": "Refactor AutoField logic into a mixin, implement checks and validators.",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [
+        "AutoFieldMixin",
+        "AutoFieldMeta"
+      ],
+      "n_new_methods": 18,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 109,
+      "n_p2p": 0
+    },
+    {
+      "instance_id": "django__django-11096",
+      "repo": "django/django",
+      "title": "Support the use of admin_order_field on properties in the admin.",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 286
+    },
+    {
+      "instance_id": "django__django-11155",
+      "repo": "django/django",
+      "title": "Support setting Secure, HttpOnly, SameSite on the language cookie",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 31
+    },
+    {
+      "instance_id": "django__django-11169",
+      "repo": "django/django",
+      "title": "Add new system check message when custom error handler 'path.to.view' cannot be imported",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 25
+    },
+    {
+      "instance_id": "django__django-11194",
+      "repo": "django/django",
+      "title": "Allow specifying a Feed language different from settings.LANGUAGE_CODE",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 23
+    },
+    {
+      "instance_id": "django__django-11239",
+      "repo": "django/django",
+      "title": "Add support for postgresql client certificates and key to dbshell.",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 5
+    },
+    {
+      "instance_id": "django__django-11278",
+      "repo": "django/django",
+      "title": "Add a system check for uniqueness of partial indexes and constraints names.",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 8,
+      "n_p2p": 4
+    },
+    {
+      "instance_id": "django__django-11564",
+      "repo": "django/django",
+      "title": "Add support for SCRIPT_NAME in STATIC_URL and MEDIA_URL",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 3,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 174
+    },
+    {
+      "instance_id": "django__django-11622",
+      "repo": "django/django",
+      "title": "Add a helpful exception for invalid values passed to AutoField/FloatField/IntegerField.",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 16,
+      "n_p2p": 306
+    },
+    {
+      "instance_id": "django__django-11991",
+      "repo": "django/django",
+      "title": "Add support for adding non-key columns to indexes",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 7,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 365,
+      "n_p2p": 0
+    },
+    {
+      "instance_id": "django__django-12122",
+      "repo": "django/django",
+      "title": "template filter |date:\"r\" not valid RFC 2822 formatted when LANGUAGE_CODE different than english",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 3,
+      "n_p2p": 14
+    },
+    {
+      "instance_id": "django__django-12161",
+      "repo": "django/django",
+      "title": "Support callable values in through_defaults.",
+      "patterns": [
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "resolve_callables"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 3,
+      "n_p2p": 49
+    },
+    {
+      "instance_id": "django__django-12172",
+      "repo": "django/django",
+      "title": "Add ability to override \"async unsafe\" checks.",
+      "patterns": [
+        "P3_ENV_VAR",
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 2
+    },
+    {
+      "instance_id": "django__django-12196",
+      "repo": "django/django",
+      "title": "Add a safeguard to debug decorators (sensitive_variables/sensitive_post_parameters) to prevent incorrect usage.",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 68
+    },
+    {
+      "instance_id": "django__django-12508",
+      "repo": "django/django",
+      "title": "Add support for ./manage.py dbshell -c SQL",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 8,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 16,
+      "n_p2p": 35
+    },
+    {
+      "instance_id": "django__django-12588",
+      "repo": "django/django",
+      "title": "Add option to remove_stale_contenttypes to remove entries for nonexistent apps.",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 5
+    },
+    {
+      "instance_id": "django__django-12748",
+      "repo": "django/django",
+      "title": "Add support to reset sequences on SQLite",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 2
+    },
+    {
+      "instance_id": "django__django-12830",
+      "repo": "django/django",
+      "title": "Add an absolute_max parameter to formset_factory",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 7,
+      "n_p2p": 118
+    },
+    {
+      "instance_id": "django__django-12928",
+      "repo": "django/django",
+      "title": "Implement autoreload behaviour for cached template loader",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "get_template_directories",
+        "reset_loaders",
+        "watch_for_template_changes",
+        "template_changed",
+        "is_django_module",
+        "is_django_path"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [
+        "get_template_directories",
+        "reset_loaders",
+        "watch_for_template_changes",
+        "template_changed",
+        "is_django_module",
+        "is_django_path"
+      ],
+      "n_f2p": 48,
+      "n_p2p": 36
+    },
+    {
+      "instance_id": "django__django-13170",
+      "repo": "django/django",
+      "title": "Support nested relations in FilteredRelation's condition",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 11,
+      "n_p2p": 30
+    },
+    {
+      "instance_id": "django__django-13230",
+      "repo": "django/django",
+      "title": "Add support for item_comments to syndication framework",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 23
+    },
+    {
+      "instance_id": "django__django-13363",
+      "repo": "django/django",
+      "title": "Add support for tzinfo parameter to TruncDate() and TruncTime().",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 76
+    },
+    {
+      "instance_id": "django__django-13448",
+      "repo": "django/django",
+      "title": "Test runner setup_databases crashes with \"TEST\": {\"MIGRATE\": False}.",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 7
+    },
+    {
+      "instance_id": "django__django-13607",
+      "repo": "django/django",
+      "title": "BaseFormSet.is_valid() produces ValidationError when there is no management form",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 4,
+      "n_p2p": 131
+    },
+    {
+      "instance_id": "django__django-13620",
+      "repo": "django/django",
+      "title": "Support for list arguments inside exclusive required groups",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 43
+    },
+    {
+      "instance_id": "django__django-13708",
+      "repo": "django/django",
+      "title": "Add a 'durable' flag to transaction.atomic()",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 8,
+      "n_p2p": 72
+    },
+    {
+      "instance_id": "django__django-13722",
+      "repo": "django/django",
+      "title": "Add a hook to customize the admin's formsets parameters",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 321
+    },
+    {
+      "instance_id": "django__django-13797",
+      "repo": "django/django",
+      "title": "Add support for fixtures compression in dumpdata",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 5,
+      "n_p2p": 41
+    },
+    {
+      "instance_id": "django__django-13800",
+      "repo": "django/django",
+      "title": "Not RFC 6265 compliant cookies in contrib.messages.",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [
+        "MessageSerializer"
+      ],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 59
+    },
+    {
+      "instance_id": "django__django-13820",
+      "repo": "django/django",
+      "title": "Permit migrations in non-namespace packages that don't have __file__",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 24
+    },
+    {
+      "instance_id": "django__django-14026",
+      "repo": "django/django",
+      "title": "Support a default value for Sum (and possibly other aggregation functions)",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [
+        "DeprecatedConvertValueMixin"
+      ],
+      "n_new_methods": 5,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 18,
+      "n_p2p": 73
+    },
+    {
+      "instance_id": "django__django-14043",
+      "repo": "django/django",
+      "title": "Add support for PostgreSQL passfile to dbshell.",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 8
+    },
+    {
+      "instance_id": "django__django-14182",
+      "repo": "django/django",
+      "title": "Add support for precision argument to Round",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 3,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 5,
+      "n_p2p": 5
+    },
+    {
+      "instance_id": "django__django-14368",
+      "repo": "django/django",
+      "title": "Support spaces separaters in ISO-8601 datetimes between times and timezone strings",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 10
+    },
+    {
+      "instance_id": "django__django-14463",
+      "repo": "django/django",
+      "title": "Add the ability to define comments in table / columns",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [
+        "AlterModelTableComment"
+      ],
+      "n_new_methods": 16,
+      "test_references_new_top_symbols": [
+        "AlterModelTableComment"
+      ],
+      "n_f2p": 745,
+      "n_p2p": 0
+    },
+    {
+      "instance_id": "django__django-14725",
+      "repo": "django/django",
+      "title": "Provide a way for model formsets to disallow new object creation",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 3,
+      "n_p2p": 64
+    },
+    {
+      "instance_id": "django__django-14802",
+      "repo": "django/django",
+      "title": "Add a helper function to make and validate cache keys.",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 348
+    },
+    {
+      "instance_id": "django__django-15248",
+      "repo": "django/django",
+      "title": "Add ability to know where an object was deleted from to pre/post delete signals",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 3,
+      "n_p2p": 13
+    },
+    {
+      "instance_id": "django__django-15272",
+      "repo": "django/django",
+      "title": "Add a management command to optimize a migration",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [
+        "Command"
+      ],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 11,
+      "n_p2p": 117
+    },
+    {
+      "instance_id": "django__django-15334",
+      "repo": "django/django",
+      "title": "Support prefetch_related() with Queryset.iterator()",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 87
+    },
+    {
+      "instance_id": "django__django-15370",
+      "repo": "django/django",
+      "title": "Introduce empty __slots__ protocol for SafeString & SafeData",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 11
+    },
+    {
+      "instance_id": "django__django-15497",
+      "repo": "django/django",
+      "title": "Add support for multiple values for the x-forwarded-proto header",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 58
+    },
+    {
+      "instance_id": "django__django-15651",
+      "repo": "django/django",
+      "title": "Implement RenameIndex in a backwards compatible way",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 139
+    },
+    {
+      "instance_id": "django__django-15789",
+      "repo": "django/django",
+      "title": "Add an encoder parameter to django.utils.html.json_script().",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 17
+    },
+    {
+      "instance_id": "django__django-15996",
+      "repo": "django/django",
+      "title": "Support for serialization of combination of Enum flags.",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 51
+    },
+    {
+      "instance_id": "django__django-16111",
+      "repo": "django/django",
+      "title": "Add support for microseconds to Now() on MySQL and SQLite.",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 1
+    },
+    {
+      "instance_id": "django__django-16511",
+      "repo": "django/django",
+      "title": "Support create defaults for update_or_create",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 12,
+      "n_p2p": 128
+    },
+    {
+      "instance_id": "django__django-16560",
+      "repo": "django/django",
+      "title": "Allow to customize the code attribute of ValidationError raised by BaseConstraint.validate",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 8,
+      "n_p2p": 66
+    },
+    {
+      "instance_id": "django__django-16883",
+      "repo": "django/django",
+      "title": "Allow to override table2model conversion for inspectdb command",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 19
+    },
+    {
+      "instance_id": "django__django-17045",
+      "repo": "django/django",
+      "title": "Add a system check for unmatched URL paths' < / >",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 30
+    },
+    {
+      "instance_id": "django__django-17058",
+      "repo": "django/django",
+      "title": "Add support for NULLS [NOT] DISTINCT to UniqueConstraint",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 366,
+      "n_p2p": 0
+    },
+    {
+      "instance_id": "django__django-9703",
+      "repo": "django/django",
+      "title": "Allow management command invocation to suggest commands for mistyped commands",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 172
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-18869",
+      "repo": "matplotlib/matplotlib",
+      "title": "Add easily comparable version info to toplevel",
+      "patterns": [
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "_parse_to_version_info",
+        "_get_version"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [
+        "_parse_to_version_info"
+      ],
+      "n_f2p": 4,
+      "n_p2p": 3
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-19743",
+      "repo": "matplotlib/matplotlib",
+      "title": "constrained_layout support for figure.legend",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 116
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-20816",
+      "repo": "matplotlib/matplotlib",
+      "title": "Add ability to disable callbacks temporarily",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 38
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-21542",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: use new style format strings for colorbar ticks",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 41
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23031",
+      "repo": "matplotlib/matplotlib",
+      "title": "[MNT]: Require that matplotlibrc/style files use utf-8 (or have an encoding cookie)",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 207
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23049",
+      "repo": "matplotlib/matplotlib",
+      "title": "[MNT]: Should plt.xticks() get a minor keyword argument",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 23
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23188",
+      "repo": "matplotlib/matplotlib",
+      "title": "[MNT]: default date limits...",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 3,
+      "n_p2p": 827
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23266",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: contour kwarg for negative_linestyle",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 8,
+      "n_p2p": 55
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23267",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: Colorbar should support location kwarg that sets both orientation and ticklocation",
+      "patterns": [
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "_get_orientation_from_location",
+        "_get_ticklocation_from_orientation"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 66
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23573",
+      "repo": "matplotlib/matplotlib",
+      "title": "The axes module structure",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [
+        "subplot_class_factory"
+      ],
+      "new_top_classes": [
+        "_SubplotBaseMeta"
+      ],
+      "n_new_methods": 8,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 7,
+      "n_p2p": 1086
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23913",
+      "repo": "matplotlib/matplotlib",
+      "title": "legend draggable as keyword",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 101
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24111",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: Default `matplotlib.colormaps[None]` to call `matplotlib.colormaps[matplotlib.rcParams['image.cmap']]`?",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 249
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24334",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: Axes.set_xticks/Axis.set_ticks only validates kwargs if ticklabels are set, but they should",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 770
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24403",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: Use `repr` instead of `str` in the error message",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 770
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24604",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: gridspec_mosaic",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 4,
+      "n_p2p": 113
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24691",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: set facecolor and edgecolor alpha separately",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 10,
+      "n_p2p": 254
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24870",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: Auto-detect bool arrays passed to contour()?",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 65
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24912",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: Allow override of contour level autoscaling",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 63
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25027",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: support RGB(A) in pcolor",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [
+        "_MeshData",
+        "PolyQuadMesh"
+      ],
+      "n_new_methods": 14,
+      "test_references_new_top_symbols": [
+        "PolyQuadMesh"
+      ],
+      "n_f2p": 8,
+      "n_p2p": 76
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25238",
+      "repo": "matplotlib/matplotlib",
+      "title": "[MNT]: FFMpegWriter does not check if out path exists when initialized. ",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 63
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25425",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: Add `get_shape` as alias for `get_size` in AxesImage, or make that include depth too",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 129
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25515",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: hi-res plot directive...",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [
+        "_parse_srcsetNodes",
+        "_copy_images_figmpl",
+        "visit_figmpl_html",
+        "visit_figmpl_latex",
+        "depart_figmpl_html",
+        "depart_figmpl_latex",
+        "figurempl_addnode",
+        "setup",
+        "_parse_srcset"
+      ],
+      "new_top_classes": [
+        "figmplnode",
+        "FigureMpl"
+      ],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 7,
+      "n_p2p": 0
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25651",
+      "repo": "matplotlib/matplotlib",
+      "title": "[MNT]: numdecs parameter in `LogLocator`",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 466
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25746",
+      "repo": "matplotlib/matplotlib",
+      "title": "Add fontfamily/labelfont to tick_params",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 804
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25775",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: Add get/set_antialiased to Text objects",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 3,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 7,
+      "n_p2p": 89
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25859",
+      "repo": "matplotlib/matplotlib",
+      "title": "[MNT]: Do not accept arbitrary positional parameters in Figure.add_axes()",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 135
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26024",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: Missing mathematical operations",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 1089
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26089",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: Add public method to update `Legend` object's loc property .",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 4,
+      "n_p2p": 126
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26160",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: Add setters for _AxLine._xy1, ._xy2, ._slope",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [
+        "AxLine"
+      ],
+      "n_new_methods": 6,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 34
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26341",
+      "repo": "matplotlib/matplotlib",
+      "title": "[MNT]: Make cyclers indexable and rely on indexing them rather than itertools.cycle",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 197
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26342",
+      "repo": "matplotlib/matplotlib",
+      "title": "[ENH]: ContourSet.set_paths",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 81
+    },
+    {
+      "instance_id": "pallets__flask-4992",
+      "repo": "pallets/flask",
+      "title": "Add a file mode parameter to flask.Config.from_file()",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 18
+    },
+    {
+      "instance_id": "pydata__xarray-3733",
+      "repo": "pydata/xarray",
+      "title": "Implement polyfit?",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "polyval",
+        "least_squares",
+        "least_squares",
+        "_nanpolyfit_1d",
+        "least_squares"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [
+        "polyval",
+        "least_squares",
+        "least_squares",
+        "least_squares"
+      ],
+      "n_f2p": 1630,
+      "n_p2p": 549
+    },
+    {
+      "instance_id": "pydata__xarray-4182",
+      "repo": "pydata/xarray",
+      "title": "Pre-expand data and attributes in DataArray/Variable HTML repr?",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 13
+    },
+    {
+      "instance_id": "pydata__xarray-4248",
+      "repo": "pydata/xarray",
+      "title": "Feature request: show units in dataset overview",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 18
+    },
+    {
+      "instance_id": "pydata__xarray-4356",
+      "repo": "pydata/xarray",
+      "title": "sum: min_count is not available for reduction with more than one dimensions",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 8,
+      "n_p2p": 604
+    },
+    {
+      "instance_id": "pydata__xarray-4819",
+      "repo": "pydata/xarray",
+      "title": "drop_sel indices in dimension that doesn't have coordinates?",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 3,
+      "n_p2p": 1792
+    },
+    {
+      "instance_id": "pydata__xarray-5033",
+      "repo": "pydata/xarray",
+      "title": "Simplify adding custom backends",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 1
+    },
+    {
+      "instance_id": "pydata__xarray-5233",
+      "repo": "pydata/xarray",
+      "title": "Calendar utilities",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "_days_in_year",
+        "convert_calendar",
+        "_interpolate_day_of_year",
+        "_convert_to_new_calendar_with_new_day_of_year",
+        "_datetime_to_decimal_year",
+        "interp_calendar",
+        "date_range",
+        "date_range_like",
+        "_is_numpy_compatible_time_range",
+        "convert_times",
+        "convert_time_or_go_back",
+        "_should_cftime_be_used"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 6,
+      "test_references_new_top_symbols": [
+        "convert_calendar",
+        "interp_calendar",
+        "date_range",
+        "date_range_like",
+        "_should_cftime_be_used"
+      ],
+      "n_f2p": 167,
+      "n_p2p": 1602
+    },
+    {
+      "instance_id": "pydata__xarray-5365",
+      "repo": "pydata/xarray",
+      "title": "Feature request: vector cross product",
+      "patterns": [
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "cross"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [
+        "cross"
+      ],
+      "n_f2p": 7,
+      "n_p2p": 240
+    },
+    {
+      "instance_id": "pydata__xarray-6135",
+      "repo": "pydata/xarray",
+      "title": "[FEATURE]: `CFTimeIndex.shift(float)`",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [
+        "Tick"
+      ],
+      "n_new_methods": 4,
+      "test_references_new_top_symbols": [
+        "Tick"
+      ],
+      "n_f2p": 14,
+      "n_p2p": 1949
+    },
+    {
+      "instance_id": "pydata__xarray-7019",
+      "repo": "pydata/xarray",
+      "title": "Alternative parallel execution frameworks in xarray",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [
+        "_chunked_first_or_last",
+        "chunked_nanfirst",
+        "chunked_nanlast",
+        "_chunked_array_with_chunks_hint",
+        "_chunked_aware_interpnd",
+        "list_chunkmanagers",
+        "load_chunkmanagers",
+        "guess_chunkmanager",
+        "get_chunked_array_type",
+        "is_chunked_array",
+        "consolidate_dask_from_array_kwargs",
+        "_resolve_doubly_passed_kwarg"
+      ],
+      "new_top_classes": [
+        "DaskManager",
+        "ChunkManagerEntrypoint"
+      ],
+      "n_new_methods": 32,
+      "test_references_new_top_symbols": [
+        "list_chunkmanagers",
+        "guess_chunkmanager",
+        "get_chunked_array_type",
+        "is_chunked_array",
+        "DaskManager",
+        "ChunkManagerEntrypoint"
+      ],
+      "n_f2p": 19,
+      "n_p2p": 0
+    },
+    {
+      "instance_id": "pylint-dev__pylint-4330",
+      "repo": "pylint-dev/pylint",
+      "title": "Have spellchecker ignore code in docstring or comments (i.e. things flanked with double backticks)",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [
+        "_strip_code_flanked_in_backticks"
+      ],
+      "new_top_classes": [
+        "WordsWithDigitsFilter",
+        "RegExFilter",
+        "ForwardSlashChunker"
+      ],
+      "n_new_methods": 3,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 9,
+      "n_p2p": 23
+    },
+    {
+      "instance_id": "pylint-dev__pylint-4339",
+      "repo": "pylint-dev/pylint",
+      "title": "Support output to a file to support tox on CI servers",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 8,
+      "n_p2p": 54
+    },
+    {
+      "instance_id": "pylint-dev__pylint-4858",
+      "repo": "pylint-dev/pylint",
+      "title": "Ignore class methods signatures with similarities \"ignore-signatures\" option enabled",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 16
+    },
+    {
+      "instance_id": "pylint-dev__pylint-6412",
+      "repo": "pylint-dev/pylint",
+      "title": "Support isinstance checks through ABCMeta for checkers and reporters",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 3,
+      "n_p2p": 1
+    },
+    {
+      "instance_id": "pylint-dev__pylint-8281",
+      "repo": "pylint-dev/pylint",
+      "title": "Support globbing patterns for source-roots",
+      "patterns": [
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "_glob_paths_csv_transformer"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 63
+    },
+    {
+      "instance_id": "pylint-dev__pylint-8312",
+      "repo": "pylint-dev/pylint",
+      "title": "Support globbing pattern for input specification",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 197
+    },
+    {
+      "instance_id": "pytest-dev__pytest-10371",
+      "repo": "pytest-dev/pytest",
+      "title": " RFE: allow to selectively disable loggers from command-line",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 3,
+      "n_p2p": 43
+    },
+    {
+      "instance_id": "pytest-dev__pytest-10442",
+      "repo": "pytest-dev/pytest",
+      "title": "Keep temporary directory for failing tests only",
+      "patterns": [
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "cleanup_dead_symlink",
+        "pytest_addoption",
+        "pytest_sessionfinish",
+        "pytest_runtest_makereport"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 5,
+      "n_p2p": 31
+    },
+    {
+      "instance_id": "pytest-dev__pytest-11047",
+      "repo": "pytest-dev/pytest",
+      "title": "support sub-second granularity/precision in `--log-date-format` (strftime `%f`)",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [
+        "DatetimeFormatter"
+      ],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 48
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5980",
+      "repo": "pytest-dev/pytest",
+      "title": "Provide an alternative to --result-log",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [
+        "pytest_addoption",
+        "pytest_configure",
+        "pytest_unconfigure"
+      ],
+      "new_top_classes": [
+        "ReportLogPlugin"
+      ],
+      "n_new_methods": 8,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 5,
+      "n_p2p": 12
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7466",
+      "repo": "pytest-dev/pytest",
+      "title": "Support NO_COLOR to disable colored output",
+      "patterns": [
+        "P3_ENV_VAR",
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 3,
+      "n_p2p": 39
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7939",
+      "repo": "pytest-dev/pytest",
+      "title": "[Feature] Allow a --sw-skip shorthand cli arg like --sw itself permits",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "pytest_sessionfinish"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 9
+    },
+    {
+      "instance_id": "pytest-dev__pytest-9133",
+      "repo": "pytest-dev/pytest",
+      "title": "Add a `deselected` parameter to `assert_outcomes()`",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 53
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10198",
+      "repo": "scikit-learn/scikit-learn",
+      "title": "add get_feature_names to CategoricalEncoder",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 41
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10459",
+      "repo": "scikit-learn/scikit-learn",
+      "title": "[RFC] Dissociate NaN and Inf when considering force_all_finite in check_array",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 26
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10899",
+      "repo": "scikit-learn/scikit-learn",
+      "title": "Setting idf_ is impossible",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 3,
+      "n_p2p": 48
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13087",
+      "repo": "scikit-learn/scikit-learn",
+      "title": "Feature request: support for arbitrary bin spacing in calibration.calibration_curve",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 8
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13467",
+      "repo": "scikit-learn/scikit-learn",
+      "title": "Implement RMSE (root-mean-square error) metric and scorer",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 4,
+      "n_p2p": 63
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13496",
+      "repo": "scikit-learn/scikit-learn",
+      "title": "Expose warm_start in Isolation forest",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 19
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13618",
+      "repo": "scikit-learn/scikit-learn",
+      "title": "Allow setting of initial hyperparameters of BayesianRidge",
+      "patterns": [
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "func"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 11
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14012",
+      "repo": "scikit-learn/scikit-learn",
+      "title": "Feature request: warm starting for histogram-based GBM",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 3,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 16,
+      "n_p2p": 0
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14544",
+      "repo": "scikit-learn/scikit-learn",
+      "title": "RFC ColumnTransformer input validation and requirements",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "_is_negative_indexing"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 5,
+      "n_p2p": 67
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25370",
+      "repo": "scikit-learn/scikit-learn",
+      "title": "sklearn.set_config(transform_output=\"pandas\") breaks TSNE embeddings",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 59
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25638",
+      "repo": "scikit-learn/scikit-learn",
+      "title": "Support nullable pandas dtypes in `unique_labels`",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 10,
+      "n_p2p": 194
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10067",
+      "repo": "sphinx-doc/sphinx",
+      "title": "To improve accessibility, set language in conf.py using sphinx-quickstart",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 78
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10137",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Allow to bail out extlink replacement suggestion",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 2
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10325",
+      "repo": "sphinx-doc/sphinx",
+      "title": "inherited-members should support more than one class",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 5
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10435",
+      "repo": "sphinx-doc/sphinx",
+      "title": "LaTeX: new Inline code highlighting from #10251 adds whitespace at start and end in pdf output",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 74
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10673",
+      "repo": "sphinx-doc/sphinx",
+      "title": "toctree contains reference to nonexisting document 'genindex', 'modindex', 'search'",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 9
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10757",
+      "repo": "sphinx-doc/sphinx",
+      "title": "linkcheck should check URLs of raw directives",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 27
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10819",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Use the index directive as a source for search",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 10
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-11311",
+      "repo": "sphinx-doc/sphinx",
+      "title": "[FEATURE] Avoid losing information in `SigElementFallbackTransform.fallback`.",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 11,
+      "n_p2p": 6
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-11489",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Allow disabling linkcheck anchor checks for specific URLs",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 32
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-11502",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Keep 'translated' node attribute",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 53
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-11503",
+      "repo": "sphinx-doc/sphinx",
+      "title": "linkcheck builder: begin using requests.Session functionality during linkchecking",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [
+        "_Session"
+      ],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 9,
+      "n_p2p": 23
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7234",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Support for `@singledispatch` functions",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [
+        "is_singledispatch_function",
+        "is_singledispatch_method"
+      ],
+      "new_top_classes": [
+        "SingledispatchFunctionDocumenter",
+        "SingledispatchMethodDocumenter"
+      ],
+      "n_new_methods": 6,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 46
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7593",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Convert :kbd: to nested <kbd> HTML elements",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [
+        "setup"
+      ],
+      "new_top_classes": [
+        "KeyboardTransform"
+      ],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [
+        "KeyboardTransform"
+      ],
+      "n_f2p": 30,
+      "n_p2p": 0
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7597",
+      "repo": "sphinx-doc/sphinx",
+      "title": "py domain: Change a type annotation for variables to a hyperlink",
+      "patterns": [
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "type_to_xref"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 27
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7760",
+      "repo": "sphinx-doc/sphinx",
+      "title": "coverage ext - config to print missing coverage as warning",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 2
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7762",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Add support for custom HTTP headers @ linkcheck",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 4
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7854",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Support for parameterized GNU style attributes on C++ code.",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [
+        "ASTBaseParenExprList"
+      ],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 43
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7961",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Support mathjax 3.0",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 9
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8026",
+      "repo": "sphinx-doc/sphinx",
+      "title": "More customization options for figure_language_filename for localized images",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 5
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8028",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Instance attributes are omitted with autosummary",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "import_ivar_by_name"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 16
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8035",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Support defining specific `:private-members:` for autodoc",
+      "patterns": [
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "merge_members_option"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 2
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8125",
+      "repo": "sphinx-doc/sphinx",
+      "title": "All identifiers should be passed to autodoc-skip-member, even if not in __all__",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [
+        "ObjectMember"
+      ],
+      "n_new_methods": 5,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 4
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8509",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Use uplatex for default latex_engine for Japanese docs",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 58
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8951",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Support C++20's spaceship operator",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 28
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8969",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Absolute/\"source-relative\" imports for csv-table :file:",
+      "patterns": [
+        "P2_REGISTRY_KEY",
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 2
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9234",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Link checker should be able to prohibit unknown redirects",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "compile_linkcheck_allowed_redirects"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 26
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9459",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Add an option to not use intersphinx references as a fallback",
+      "patterns": [
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "_create_element_from_result",
+        "_resolve_reference_in_domain_by_target",
+        "_resolve_reference_in_domain",
+        "_resolve_reference",
+        "inventory_exists",
+        "resolve_reference_in_inventory",
+        "resolve_reference_any_inventory",
+        "resolve_reference_detect_inventory"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 17
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9665",
+      "repo": "sphinx-doc/sphinx",
+      "title": "python bases in packages - follow up on #4944",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 22
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9828",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Support for fuzzy translations",
+      "patterns": [
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 1,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 48
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9829",
+      "repo": "sphinx-doc/sphinx",
+      "title": "Add a way to defer loading of MathJax",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 12
+    },
+    {
+      "instance_id": "sympy__sympy-13309",
+      "repo": "sympy/sympy",
+      "title": "implement Piecewise rewriting for Min and Max",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN"
+      ],
+      "new_top_fns": [
+        "_minmax_as_Piecewise"
+      ],
+      "new_top_classes": [],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 14
+    },
+    {
+      "instance_id": "sympy__sympy-18477",
+      "repo": "sympy/sympy",
+      "title": "Allow to set min_fixed and max_fixed for Float in the printers",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 214
+    },
+    {
+      "instance_id": "sympy__sympy-18667",
+      "repo": "sympy/sympy",
+      "title": "Added new feature Schur_Number",
+      "patterns": [
+        "P4_NEW_METHOD",
+        "P5_NEW_TOPLEVEL_FN",
+        "P6_NEW_TOPLEVEL_CLASS"
+      ],
+      "new_top_fns": [
+        "_schur_subsets_number",
+        "schur_partition",
+        "_generate_next_list"
+      ],
+      "new_top_classes": [
+        "SchurNumber"
+      ],
+      "n_new_methods": 2,
+      "test_references_new_top_symbols": [
+        "schur_partition",
+        "SchurNumber"
+      ],
+      "n_f2p": 1,
+      "n_p2p": 831
+    },
+    {
+      "instance_id": "sympy__sympy-18765",
+      "repo": "sympy/sympy",
+      "title": "Introduce 'evaluate' keyword argument in MatAdd and MatMul",
+      "patterns": [
+        "P1_NEW_KWARG",
+        "P4_NEW_METHOD"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 4,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 26
+    },
+    {
+      "instance_id": "sympy__sympy-19254",
+      "repo": "sympy/sympy",
+      "title": "sympy.polys.factortools.dmp_zz_mignotte_bound improvement",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 18
+    },
+    {
+      "instance_id": "sympy__sympy-21436",
+      "repo": "sympy/sympy",
+      "title": "Support orienting adjacent reference frames in arbitrary orders",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 1,
+      "n_p2p": 23
+    },
+    {
+      "instance_id": "sympy__sympy-21952",
+      "repo": "sympy/sympy",
+      "title": "If n is even, n**2/2 should also be even",
+      "patterns": [
+        "P7_LINE_EDIT_ONLY"
+      ],
+      "new_top_fns": [],
+      "new_top_classes": [],
+      "n_new_methods": 0,
+      "test_references_new_top_symbols": [],
+      "n_f2p": 2,
+      "n_p2p": 192
+    }
+  ]
+}
